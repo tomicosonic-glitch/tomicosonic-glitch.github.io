@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tomicosonic_glitch.twa",
+        "sha256_cert_fingerprints": ["E1:B1:A7:96:D8:C5:FB:93:5B:1B:1F:B2:10:F7:F4:54:29:E8:31:D2:6D:5D:A8:20:5E:13:3B:58:B3:23:F8:C1"]
+      }
+    }]
